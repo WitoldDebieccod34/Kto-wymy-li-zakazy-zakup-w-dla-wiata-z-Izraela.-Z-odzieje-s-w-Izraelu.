@@ -7,3 +7,4 @@ Produkty Premium giną przez prawo w piecu. Te wszystkie afery zakazy od tysięc
 Do tych afer można zaliczyć też miliony ludzi kocha grę w lotto lub serial czy inne rzeczy to radio harrp tak steruje tą cywilizacją steruje Egipt i Izrael na radio i robi ludziom psikusy do prasy. NP.: zabieranie auta i prawa jazdy. Czy afery z trzęsieniem ziemi. 
 Oni też tym co nie uznają Izraela i Egiptu ich rządu dają leki uspokajające co wymazują z diety kawę i energetyki i słodycze i słodkie napoje i karzą nie jeść mięsa a karzą żyć vege. 
 Tym ludziom po leczeniu dają jakieś maskary w płaszczu i kocu, i afery ciąży. 
+Oni też wymyślili leki aby było więcej ludzi służących bez mózgu sejmowi i senatowi. Godzących się pracować za 927 zł miesięcznie. 
